@@ -1,0 +1,7 @@
+name,barcode,branch,quantity,price,expiry_date,avg_daily_sales
+Milk 500ml,8901001,Chennai,40,30,2026-10-23,5
+Bread,8901002,Chennai,25,40,2026-10-22,6
+Paracetamol,8901003,Madurai,100,15,2026-10-28,3
+Curd 200g,8901004,Madurai,30,25,2026-10-20,4
+Biscuits,8901005,Chennai,200,10,2027-02-01,8
+Cake,8901006,Coimbatore,12,350,2026-10-24,1
